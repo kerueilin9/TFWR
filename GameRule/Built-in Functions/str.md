@@ -1,10 +1,13 @@
-str(object)
+# str(object)
 
-returns a string representation of object.
+**Returns:** A string representation of object.
 
-takes 1 ticks to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 string = str(1000)
+```
 
-For more related information see: <u><link="docs/scripting/debug.md">Debug</link></u>
+**See also:** [Debug](../Programming/Debug.md)

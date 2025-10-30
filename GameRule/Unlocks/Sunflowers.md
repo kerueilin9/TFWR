@@ -1,13 +1,13 @@
-<line-height=50%><size=40px>Sunflowers</size>
-</line-height>
-<u><link="objects/sunflower">Sunflowers</link></u> collect the power of the sun. You can harvest that power.
+# Sunflowers
+
+[Sunflowers](../Entities/All%20Entities.md) collect the power of the sun. You can harvest that power.
 
 Planting them works exactly like planting carrots or pumpkins.
 
 Harvesting a grown sunflower yields power.
 If there are at least 10 sunflowers on the farm and you harvest the one with the largest number of petals you get 5 times more power!
 
-measure() returns the number of petals of the sunflower under the drone.
+`measure()` returns the number of petals of the sunflower under the drone.
 Sunflowers have at least 7 and at most 15 petals.
 They can already be measured before they are fully grown.
 

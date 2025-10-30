@@ -1,20 +1,23 @@
-<line-height=50%><size=40px>Sets</size>
-</line-height>
-Sets are like <u><link="docs/scripting/dicts.md">dictionaries</link></u>, but without values. They're just an unordered set of keys.
+# Sets
+
+Sets are like [dictionaries](Dictionaries.md), but without values. They're just an unordered set of keys.
 
 They are created like dictionaries, but without values.
+
+```python
 set = {North, East, West}
+```
 
-Use set() to create an empty set. Note that {} creates an empty dictionary.
+Use `set()` to create an empty set. Note that `{}` creates an empty dictionary.
 
-Use set.add(elem) to add a new element to the set.
+Use `set.add(elem)` to add a new element to the set.
 
-Use set.remove(elem) to remove an element from a set.
+Use `set.remove(elem)` to remove an element from a set.
 
-Use if elem in set: to check if the set contains an element.
+Use `if elem in set:` to check if the set contains an element.
 
-Use for elem in set: to iterate all elements in the set.
-For larger sets the in operator performs much faster than it would on a list.
+Use `for elem in set:` to iterate all elements in the set.
+For larger sets the `in` operator performs much faster than it would on a list.
 
 Just like dictionaries, sets are unordered, so there are no guarantees about the order in which the elements are iterated.
 

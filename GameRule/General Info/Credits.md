@@ -1,54 +1,52 @@
-<line-height=50%><size=40px>Credits</size>
-</line-height>
+# Credits
 
-<line-height=50%><size=32px>The Farmer Was Replaced</size>
-</line-height>
+## The Farmer Was Replaced
 
-<line-height=50%><size=24px>Programming, Game Design and Art</size>
-</line-height>
+### Programming, Game Design and Art
+
 Timon Herzog
 
-<line-height=50%><size=24px>Music and Sound Effects</size>
-</line-height>
+### Music and Sound Effects
+
 Floris Demandt
 
-<line-height=50%><size=24px>Published by Metaroot</size>
-</line-height>
-Andri Weidmann
-Flurin Weidmann
-Nathalie Weidmann
+### Published by Metaroot
 
-<line-height=50%><size=24px>Key Art</size>
-</line-height>
+- Andri Weidmann
+- Flurin Weidmann
+- Nathalie Weidmann
+
+### Key Art
+
 Stephanie Stutz
 
-<line-height=50%><size=24px>Allcorrect</size>
-</line-height>
-Maria Pavlova (Russian Translation)
-Evgeniia Ushakova (Russian Translation)
-Melanie Chen (Chinese Translation)
-Siyoon Ji (Korean Translation)
-Mina Horiba-Maguire (Japanese Translation)
-Danil Belousov (Account Manager)
-Elizaveta Shevchenko (Team Lead)
-Yulia Tregubova (Project Manager)
+### Allcorrect
 
-<line-height=50%><size=24px>Community Translation Contributors</size>
-</line-height>
-HoshiyomiLusia
-Liuxun
-Davide Altamura
+- Maria Pavlova (Russian Translation)
+- Evgeniia Ushakova (Russian Translation)
+- Melanie Chen (Chinese Translation)
+- Siyoon Ji (Korean Translation)
+- Mina Horiba-Maguire (Japanese Translation)
+- Danil Belousov (Account Manager)
+- Elizaveta Shevchenko (Team Lead)
+- Yulia Tregubova (Project Manager)
 
-<line-height=50%><size=24px>Discord Moderators</size>
-</line-height>
-MrBlobfish
-Josh Markey
-danielrab
-Jeff Siebold aka Noon Knight
+### Community Translation Contributors
 
-<line-height=50%><size=24px>Special Thanks</size>
-</line-height>
-Jonas Bornhöft
-ThatMerlinGuy
-Ramón Buchenberger
-Swiss Game Hub
+- HoshiyomiLusia
+- Liuxun
+- Davide Altamura
+
+### Discord Moderators
+
+- MrBlobfish
+- Josh Markey
+- danielrab
+- Jeff Siebold aka Noon Knight
+
+### Special Thanks
+
+- Jonas Bornhöft
+- ThatMerlinGuy
+- Ramón Buchenberger
+- Swiss Game Hub

@@ -1,7 +1,7 @@
-<line-height=50%><size=40px>Carrots</size>
-</line-height>
-Before you can plant carrots with plant(Entities.Carrot), you have to till the soil. This will change the ground to Grounds.Soil. To till the soil, simply call till(). Calling till() again will change it back to Grounds.Grassland.
+# Carrots
 
-Planting carrots costs wood and hay. These items will be automatically removed when calling plant(Entities.Carrot).
+Before you can plant carrots with `plant(Entities.Carrot)`, you have to till the soil. This will change the ground to `Grounds.Soil`. To till the soil, simply call `till()`. Calling `till()` again will change it back to `Grounds.Grassland`.
 
-You can see the cost of any plant on its <u><link="objects/carrot">own page</link></u>.
+Planting carrots costs wood and hay. These items will be automatically removed when calling `plant(Entities.Carrot)`.
+
+You can see the cost of any plant on its [own page](../Entities/All Entities.md).

@@ -1,17 +1,22 @@
-simulate(filename, sim_unlocks, sim_items, sim_globals, seed, speedup)
+# simulate(filename, sim_unlocks, sim_items, sim_globals, seed, speedup)
+
 Starts a simulation for the leaderboard using the specified filename as a starting point.
 
-sim_unlocks: A sequence containing the starting unlocks.
-sim_items: A dict mapping items to amounts. The simulation starts with these items.
-sim_globals: A dict mapping variable names to values. The simulation starts with these variables in the global scope.
-seed: The random seed of the simulation. Must be a positive integer.
-speedup: The starting speedup.
+**Parameters:**
 
-returns the time it took to run the simulation.
+- `sim_unlocks`: A sequence containing the starting unlocks.
+- `sim_items`: A dict mapping items to amounts. The simulation starts with these items.
+- `sim_globals`: A dict mapping variable names to values. The simulation starts with these variables in the global scope.
+- `seed`: The random seed of the simulation. Must be a positive integer.
+- `speedup`: The starting speedup.
 
-takes 200 ticks to execute.
+**Returns:** The time it took to run the simulation.
 
-example:
+**Execution time:** 200 ticks
+
+## Example
+
+```python
 filename = "f1"
 sim_unlocks = Unlocks
 sim_items = {Items.Carrot : 10000, Items.Hay : 50}
@@ -20,5 +25,6 @@ seed = 0
 speedup = 64
 
 run_time = simulate(filename, sim_unlocks, sim_items, sim_globals, seed, speedup)
+```
 
-For more related information see: <u><link="docs/unlocks/simulation.md">Simulation</link></u>
+**See also:** [Simulation](../Unlocks/Simulation.md)

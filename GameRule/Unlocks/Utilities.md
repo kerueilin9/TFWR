@@ -1,5 +1,7 @@
-<line-height=50%><size=32px>Utilities</size>
-</line-height>
-Unlocks the min(), max(), abs() and random() functions.
+# Utilities
 
-random_index = random() \* len(list) // 1
+Unlocks the `min()`, `max()`, `abs()` and `random()` functions.
+
+```python
+random_index = random() * len(list) // 1
+```

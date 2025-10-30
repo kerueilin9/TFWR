@@ -1,10 +1,14 @@
-pet_the_piggy()
+# pet_the_piggy()
+
 Pets the piggy! This action is not affected by speed upgrades.
 
-returns None
+**Returns:** `None`
 
-takes 1s to execute.
+**Execution time:** 1s
 
-example:
+## Example
+
+```python
 while True:
-pet_the_piggy()
+    pet_the_piggy()
+```

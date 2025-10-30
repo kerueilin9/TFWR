@@ -1,2 +1,4 @@
-Grassland
-Soil
+# All Grounds
+
+- Grassland
+- Soil

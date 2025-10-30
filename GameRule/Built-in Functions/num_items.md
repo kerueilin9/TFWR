@@ -1,12 +1,16 @@
-num_items(item)
+# num_items(item)
+
 Find out how much of item you currently have.
 
-returns the number of item currently in your inventory.
+**Returns:** The number of item currently in your inventory.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 if num_items(Items.Fertilizer) > 0:
-use_item(Items.Fertilizer)
+    use_item(Items.Fertilizer)
+```
 
-For more related information see: <u><link="docs/unlocks/senses.md">Senses</link></u>
+**See also:** [Senses](../Unlocks/Senses.md)

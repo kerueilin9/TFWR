@@ -1,13 +1,15 @@
-<line-height=50%><size=40px>Expand 1</size>
-</line-height>
-Also see <u><link="docs/unlocks/expand_2.md">Expand_2</link></u>
+# Expand 1
 
-Your farm has grown! This space is not much use if you can't move the drone, so there is a new function move() that moves the drone. move() requires that you specify the direction in which you want the drone to move. There are four new constants for this: North, East, South, West
+Also see [Expand_2](Expand%202.md)
 
-For example, move(North) will move the drone one square to the north.
+Your farm has grown! This space is not much use if you can't move the drone, so there is a new function `move()` that moves the drone. `move()` requires that you specify the direction in which you want the drone to move. There are four new constants for this: `North`, `East`, `South`, `West`
+
+For example, `move(North)` will move the drone one square to the north.
 
 If you move over the edge of the farm the drone will be moved to the other side of the farm.
 The following example code will keep moving the drone north and wrap back to the start when it reaches the edge of the farm:
 
+```python
 while True:
-move(North)
+    move(North)
+```

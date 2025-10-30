@@ -1,12 +1,16 @@
-get_water()
+# get_water()
+
 Get the current water level under the drone.
 
-returns the water level under the drone as a number between 0 and 1.
+**Returns:** The water level under the drone as a number between 0 and 1.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 if get_water() < 0.5:
-use_item(Items.Water)
+    use_item(Items.Water)
+```
 
-For more related information see: <u><link="docs/unlocks/watering.md">Watering</link></u>
+**See also:** [Watering](../Unlocks/Watering.md)

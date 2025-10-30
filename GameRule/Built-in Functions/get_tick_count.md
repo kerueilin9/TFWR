@@ -1,13 +1,17 @@
-get_tick_count()
+# get_tick_count()
+
 Used to measure the number of ticks performed.
 
-returns the number of ticks performed since the start of execution.
+**Returns:** The number of ticks performed since the start of execution.
 
-takes 0 tick to execute.
+**Execution time:** 0 ticks
 
-example:
+## Example
+
+```python
 do_something()
 
 print(get_tick_count())
+```
 
-For more related information see: <u><link="docs/unlocks/timing.md">Timing</link></u>
+**See also:** [Timing](../Unlocks/Timing.md)

@@ -1,11 +1,15 @@
-clear()
+# clear()
+
 Removes everything from the farm, moves the drone back to position (0,0) and changes the hat back to the straw hat.
 
-returns None
+**Returns:** `None`
 
-takes 200 ticks to execute.
+**Execution time:** 200 ticks
 
-example:
+## Example
+
+```python
 clear()
+```
 
-For more related information see: <u><link="docs/unlocks/plant.md">Plant</link></u>
+**See also:** [Plant](../Unlocks/Plant.md)

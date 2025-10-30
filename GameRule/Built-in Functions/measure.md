@@ -1,17 +1,23 @@
-measure(direction = None)
+# measure(direction = None)
+
 Can measure some values on some entities. The effect of this depends on the entity.
 
-If direction is not None it measures the neighboring entity in the given direction.
+If direction is not `None` it measures the neighboring entity in the given direction.
 
-returns the number of petals of a sunflower.
-returns the next position for a treasure or apple.
-returns the size of a cactus.
-returns a mysterious number for a pumpkin.
-returns None for all other entities.
+**Returns:**
 
-takes 1 tick to execute.
+- The number of petals of a sunflower.
+- The next position for a treasure or apple.
+- The size of a cactus.
+- A mysterious number for a pumpkin.
+- `None` for all other entities.
 
-example:
+**Execution time:** 1 tick
+
+## Example
+
+```python
 num_petals = measure()
+```
 
-For more related information see: <u><link="docs/unlocks/sunflowers.md">Sunflowers</link></u>
+**See also:** [Sunflowers](../Unlocks/Sunflowers.md)

@@ -1,11 +1,15 @@
-random()
+# random()
+
 Samples a random number between 0 (inclusive) and 1 (exclusive).
 
-returns the random number.
+**Returns:** The random number.
 
-takes 1 ticks to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 def random_elem(list):
-index = random() \* len(list) // 1
-return list[index]
+    index = random() * len(list) // 1
+    return list[index]
+```

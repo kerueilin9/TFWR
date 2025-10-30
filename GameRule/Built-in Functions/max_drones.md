@@ -1,12 +1,15 @@
-max_drones()
+# max_drones()
 
-returns the maximum number of drones that you can have in the farm.
+**Returns:** The maximum number of drones that you can have in the farm.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 while num_drones() < max_drones():
-spawn_drone("some_file_name")
-move(East)
+    spawn_drone("some_file_name")
+    move(East)
+```
 
-For more related information see: <u><link="docs/unlocks/megafarm.md">Megafarm</link></u>
+**See also:** [Mega Farm](../Unlocks/Mega%20Farm.md)

@@ -1,12 +1,16 @@
-get_entity_type()
+# get_entity_type()
+
 Find out what kind of entity is under the drone.
 
-returns None if the tile is empty, otherwise returns the type of the entity under the drone.
+**Returns:** `None` if the tile is empty, otherwise returns the type of the entity under the drone.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 if get_entity_type() == Entities.Grass:
-harvest()
+    harvest()
+```
 
-For more related information see: <u><link="docs/unlocks/senses.md">Senses</link></u>
+**See also:** [Senses](../Unlocks/Senses.md)

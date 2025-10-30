@@ -1,14 +1,18 @@
-has_finished(drone)
+# has_finished(drone)
+
 Checks if the given drone has finished.
 
-returns True if the drone has finished, False otherwise.
+**Returns:** `True` if the drone has finished, `False` otherwise.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 drone = spawn_drone(function)
 while not has_finished(drone):
-do_something_else()
+    do_something_else()
 result = wait_for(drone)
+```
 
-For more related information see: <u><link="docs/unlocks/megafarm.md">Megafarm</link></u>
+**See also:** [Mega Farm](../Unlocks/Mega%20Farm.md)

@@ -1,10 +1,14 @@
-harvest()
+# harvest()
+
 Harvests the entity under the drone.
 If you harvest an entity that can't be harvested, it will be destroyed.
 
-returns True if an entity was removed, False otherwise.
+**Returns:** `True` if an entity was removed, `False` otherwise.
 
-takes 200 ticks to execute if an entity was removed, 1 tick otherwise.
+**Execution time:** 200 ticks if an entity was removed, 1 tick otherwise.
 
-example:
+## Example
+
+```python
 harvest()
+```

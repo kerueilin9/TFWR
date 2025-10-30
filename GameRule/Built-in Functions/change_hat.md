@@ -1,9 +1,13 @@
-change_hat(hat)
+# change_hat(hat)
+
 Changes the hat of the drone to hat.
 
-returns None
+**Returns:** `None`
 
-takes 200 ticks to execute.
+**Execution time:** 200 ticks
 
-example:
+## Example
+
+```python
 change_hat(Hats.Dinosaur_Hat)
+```

@@ -1,11 +1,15 @@
-quick_print(*args)
-Prints a value just like print(*args) but it doesn't stop to write it into the air so it can only be found on the output page.
+# quick_print(\*args)
 
-returns None
+Prints a value just like `print(*args)` but it doesn't stop to write it into the air so it can only be found on the output page.
 
-takes 0 ticks to execute.
+**Returns:** `None`
 
-example:
+**Execution time:** 0 ticks
+
+## Example
+
+```python
 quick_print("hi mom")
+```
 
-For more related information see: <u><link="docs/scripting/debug.md">Debug</link></u>
+**See also:** [Debug](../Programming/Debug.md)

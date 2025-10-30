@@ -1,9 +1,14 @@
-<line-height=50%><size=40px>Auto Unlocks</size>
-</line-height>
-To fully automate the game, you can use the unlock() function to automatically unlock features.
-For example, you can use unlock(Unlocks.Speed) and unlock(Unlocks.Expand) to unlock the speed and expansion features.
+# Auto Unlocks
 
-To determine the cost of an unlock, simply use the get_cost() function as you would for a plant or item.
+To fully automate the game, you can use the `unlock()` function to automatically unlock features.
+For example, you can use `unlock(Unlocks.Speed)` and `unlock(Unlocks.Expand)` to unlock the speed and expansion features.
+
+To determine the cost of an unlock, simply use the `get_cost()` function as you would for a plant or item.
+
 Example:
+
+```python
 get_cost(Unlocks.Loops)
-returns {Items.Hay:5}
+```
+
+returns `{Items.Hay:5}`

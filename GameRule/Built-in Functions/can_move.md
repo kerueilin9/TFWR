@@ -1,12 +1,16 @@
-can_move(direction)
+# can_move(direction)
+
 Checks if the drone can move in the specified direction.
 
-returns True if the drone can move, False otherwise.
+**Returns:** `True` if the drone can move, `False` otherwise.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 if can_move(North):
-move(North)
+    move(North)
+```
 
-For more related information see: <u><link="docs/unlocks/mazes.md">Mazes</link></u>
+**See also:** [Mazes](../Unlocks/Mazes.md)

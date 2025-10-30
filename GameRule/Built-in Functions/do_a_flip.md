@@ -1,10 +1,14 @@
-do_a_flip()
+# do_a_flip()
+
 Makes the drone do a flip! This action is not affected by speed upgrades.
 
-returns None
+**Returns:** `None`
 
-takes 1s to execute.
+**Execution time:** 1s
 
-example:
+## Example
+
+```python
 while True:
-do_a_flip()
+    do_a_flip()
+```

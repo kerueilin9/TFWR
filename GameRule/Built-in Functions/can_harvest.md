@@ -1,12 +1,16 @@
-can_harvest()
+# can_harvest()
+
 Used to find out if plants are fully grown.
 
-returns True if there is an entity under the drone that is ready to be harvested, False otherwise.
+**Returns:** `True` if there is an entity under the drone that is ready to be harvested, `False` otherwise.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 if can_harvest():
-harvest()
+    harvest()
+```
 
-For more related information see: <u><link="docs/unlocks/speed.md">Speed</link></u>
+**See also:** [Speed Upgrade](../Unlocks/Speed%20Upgrade.md)

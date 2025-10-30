@@ -1,12 +1,16 @@
-len(collection)
+# len(collection)
+
 Get the number of elements in a list, set, dict or tuple.
 
-returns the length of the collection.
+**Returns:** The length of the collection.
 
-takes 1 tick to execute.
+**Execution time:** 1 tick
 
-example:
+## Example
+
+```python
 for i in range(len(list)):
-list[i] += 1
+    list[i] += 1
+```
 
-For more related information see: <u><link="docs/scripting/lists.md">Lists</link></u>
+**See also:** [Lists](../Programming/Lists.md)

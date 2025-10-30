@@ -1,6 +1,8 @@
-<line-height=50%><size=40px>Debug</size>
-</line-height>
+# Debug
+
 Sometimes your code just doesn't work and you need to find out why. There are a couple of tools to help you do that.
+
+## Step-by-Step Execution
 
 The first is to execute the program step by step.
 You can go into step-by-step mode with the button next to the Execute button or by setting a breakpoint.
@@ -11,24 +13,39 @@ When execution reaches the line where the breakpoint is, it will automatically s
 
 When you move your mouse over a variable, its current value is displayed.
 
-The print() function can also be very useful. It will write any value passed to it directly into the air.
+## The print() Function
 
-Examples:
+The `print()` function can also be very useful. It will write any value passed to it directly into the air.
 
-Print "0.24".
+**Examples:**
+
+Print "0.24":
+
+```python
 print(0.24)
+```
 
-Print "True" or "False".
+Print "True" or "False":
+
+```python
 print(can_harvest())
+```
 
-Print the current position.
+Print the current position:
+
+```python
 print(get_pos_x(), get_pos_y())
+```
 
-The print function prints the value directly into the air and to the <u><link="docs/output.md">Output</link></u> page.
+The print function prints the value directly into the air and to the Output page.
+
+## quick_print() Function
 
 Writing into the air can sometimes be a bit slow if you want to print a lot of values.
-In this case you can use the quick_print() function which prints only to the output window.
+In this case you can use the `quick_print()` function which prints only to the output window.
+
+## Output Window
 
 The output window also logs warnings and errors, so if something doesn't work as expected it can be useful to check that.
 
-When the execution stops, the output is also written to the output.txt file in the game folder. <u><link="persistent_data_path/output.txt">output.txt</link></u>.
+When the execution stops, the output is also written to the `output.txt` file in the game folder.

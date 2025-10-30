@@ -1,11 +1,15 @@
-use_item(item, n=1)
-Attempts to use the specified item n times. Can only be used with some items including Items.Water, Items.Fertilizer.
+# use_item(item, n=1)
 
-returns True if an item was used, False otherwise.
+Attempts to use the specified item n times. Can only be used with some items including `Items.Water`, `Items.Fertilizer`.
 
-takes 200 ticks to execute if it succeeded, 1 tick otherwise.
+**Returns:** `True` if an item was used, `False` otherwise.
 
-example:
+**Execution time:** 200 ticks if it succeeded, 1 tick otherwise.
+
+## Example
+
+```python
 use_item(Items.Fertilizer)
+```
 
-For more related information see: <u><link="docs/unlocks/watering.md">Watering</link></u>
+**See also:** [Watering](../Unlocks/Watering.md)
